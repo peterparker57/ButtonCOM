@@ -9,7 +9,7 @@ ui_library: "WebView2"
 
 repository:
   url: "https://github.com/peterparker57/ButtonCOM"
-  branch: "main"
+  branch: "master"
 
 author:
   name: "John Hickey"
