@@ -1,0 +1,21 @@
+# Build outputs
+bin/
+obj/
+
+# SQLite database
+*.db
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# NuGet
+packages/
+
+# Rider
+.idea/
+
+# OS generated files
+Thumbs.db
+.DS_Store
